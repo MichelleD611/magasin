@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Connexion</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body >
+<form action="traitement connect.php" method="POST">
+    
+  <div class="formulaire">
+    <h2>Connexion</h2>
+
+    <label>Login :</label>
+    <input type="text" id="champLogin" name="login" placeholder="Entrez votre login" required>
+
+    <label>Password :</label>
+    <input type="password" id="champPassword" name="motdepasse" placeholder="Entrez votre password" required>
+    
+    <p id="erreur"></p>
+
+
+    <div class="btn-groupe">
+      <button type="submit" id="btnConnexion">Se connecter</button>
+     
+       <a href="inscrire.html" target="_blank">
+       <button type="button"id="btnInscrire"  >S'inscrire</button>
+      </a>
+    </div>
+  </div>
+</form>
+  <canvas id="particles"></canvas>
+<script src="script.js"></script>
+  
+
+</body>
+</html>
+
