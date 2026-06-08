@@ -1,0 +1,72 @@
+:root {
+  --fond: #f4f6f9;       /* fond global gris très clair */
+  --blanc: #ffffff;      /* blanc pur */
+  --marine: #003366;     /* bleu marine principal */
+  --marine-clair: #0055aa; /* bleu marine plus clair pour hover */
+  --texte: #000000;      /* texte noir */
+  --bordure: #cccccc;    /* gris clair pour bordures */
+}
+
+/* Style global */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--fond);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Conteneur du formulaire */
+form {
+  background-color: var(--blanc);
+  padding: 25px 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 350px;
+}
+
+/* Chaque champ */
+form div {
+  margin-bottom: 15px;
+}
+
+/* Labels */
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: var(--marine);
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid var(--bordure);
+  border-radius: 4px;
+  transition: border-color 0.3s;
+  color: var(--texte);
+}
+
+input:focus {
+  border-color: var(--marine);
+  outline: none;
+}
+
+/* Bouton */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--marine);
+  color: var(--blanc);
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: var(--marine-clair);
+}

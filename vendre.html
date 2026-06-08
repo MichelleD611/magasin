@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vente - Application</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div>
+        <form action="vendre.php" method="post">
+
+            <h2>INFORMATIONS CLIENT</h2>
+
+            <label>ID Client (nombre entier) :</label><br>
+            <input type="number" name="id_client" required><br><br>
+
+            <label>Nom :</label><br>
+            <input type="text" name="nom" required><br><br>
+
+            <label>Prénom :</label><br>
+            <input type="text" name="prenom" required><br><br>
+
+            <label>Âge :</label><br>
+            <input type="number" name="age" required><br><br>
+
+            <label>Ville :</label><br>
+            <input type="text" name="ville" required><br><br>
+
+            <label>Adresse :</label><br>
+            <input type="text" name="adresse" required><br><br>
+
+            <label>Mail :</label><br>
+            <input type="email" name="mail" required><br><br>
+
+            <label>Numéro de Téléphone :</label><br>
+            <input type="text" name="numero" required><br><br>
+
+            <h2>INFORMATION ARTICLE</h2>
+
+            <label>ID Article :</label><br>
+            <input type="number" name="id_article" required><br><br>
+
+            <label>Désignation :</label><br>
+            <input type="text" name="design" required><br><br>
+
+            <label>Prix unitaire :</label><br>
+            <input type="number" name="prix_unit" required><br><br>
+
+            <label>Quantité :</label><br>
+            <input type="number" name="qte" required><br><br>
+            <label for="categorie">Catégorie :</label>
+            <input type="text" name="categorie" required><br><br>
+
+            <h2>DÉTAILS COMMANDE</h2>
+
+            
+
+            <label>Date :</label><br>
+            <input type="date" name="date" required><br><br>
+
+            <button type="submit" name="submit">Valider</button><br><br>
+
+        </form>
+    </div>
+</body>
+</html>

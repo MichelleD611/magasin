@@ -1,0 +1,67 @@
+:root {
+  --marine: #051b31;       /* bleu marine */
+  --marine-light: #72a3d4; /* variante plus claire */
+  --blanc: #f3a7a7;        /* blanc */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--blanc);
+  color: var(--marine);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+form {
+  background-color: var(--marine);
+  color: var(--blanc);
+  padding: 2rem;
+  border-radius: 8px;
+  width: 350px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.4rem;
+  border: 1px solid var(--marine-light);
+  border-radius: 25px;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--blanc);
+  box-shadow: 0 0 5px var(--marine-light);
+}
+
+button {
+  margin-top: 1.5rem;
+  width: fit-content;
+  padding: 0.8rem 2rem;
+  background-color: var(--blanc);
+  color: var(--marine);
+  border: none;
+  border-radius: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.4s;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+button:hover {
+  background-color: var(--marine-light);
+  color: var(--blanc);
+}

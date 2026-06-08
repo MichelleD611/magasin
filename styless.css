@@ -1,0 +1,71 @@
+:root {
+  --marine: #99adc3;       /* bleu marine */
+  --marine-light: #5fabf7; /* variante plus claire */
+  --blanc: #230303; 
+    --lab:#fafafa;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: var(--blanc);
+  color: var(--marine);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+form {
+  background-color: var(--marine);
+  color: var(--lab);
+  padding: 2rem;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 4px 10px rgba(24, 1, 1, 0.2);
+  max-height: 500px;
+  overflow-y: auto;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+input {
+  width: 350px;
+  padding: 0.6rem;
+  margin-top: 0.4rem;
+  border: 1px solid var(--marine-light);
+  border-radius: 18px;
+  outline: none;
+
+}
+
+input:hover {
+  border-color: var(--blanc);
+  box-shadow: 0 0 5px var(--marine-light);
+
+}
+.boutons{
+    display: flex;
+    gap: 15px;
+}
+input[type="submit"]{
+    width: auto;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+input[type="reset"]{
+     width: auto;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+h3{
+    text-align: center;
+    color: var(--lab);
+    margin-top: 15px;
+    font-weight: bold;
+}
